@@ -2,6 +2,10 @@ __Documentación__
 
 * [Portada](https://github.com/Aykull/BlaCEkJack/wiki)
 
+* [Diseño inicial de la solución](https://github.com/Aykull/BlaCEkJack/wiki/Dise%C3%B1o-inicial-de-la-soluci%C3%B3n)
+
+* [Diseño final de la solución](https://github.com/Aykull/BlaCEkJack/wiki/Dise%C3%B1o-final-de-la-soluci%C3%B3n)
+
 * [Descripción de las funciones implementadas](https://github.com/Aykull/BlaCEkJack/wiki/Descripci%C3%B3n-de-las-funciones-implementadas)
 
 * [Descripción de las estructuras de datos desarrolladas](https://github.com/Aykull/BlaCEkJack/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
