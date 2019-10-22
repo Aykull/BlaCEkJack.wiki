@@ -13,8 +13,6 @@
 
 ### (lenList lista)
 
-### (MatrixJuego (bCEj 3))
-
 ### (PedirCarta Jugador numRandom deck)
 
 ## Funciones implementadas para la interfaz de la tarea
