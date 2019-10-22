@@ -5,7 +5,7 @@
 
 ### Programa de Licenciatura en Ingeniería en Computadores
 
-### Curso: 
+### Curso:  CE-3104  Lenguajes, Compiladores e intérpretes 
 
 ## **BlaCEkJack** 
 
@@ -14,7 +14,11 @@ Marco Rivera
 
 ### **Estudiantes - carne:**
 
-Lucia Monge Golcher - 2017147709    
+Josue Mata Rojas - 2014081222 
+
+Lucia Monge Golcher - 2017147709  
+
+Edgar Gonzales Chacon - 2018156158 
 
  ### **Grupo:**
  1
