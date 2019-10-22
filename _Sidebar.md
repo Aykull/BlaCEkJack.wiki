@@ -13,6 +13,8 @@ __Documentación__
 * [Plan de Actividades realizadas por estudiante](https://github.com/Aykull/BlaCEkJack/wiki/Plan-de-Actividades-realizadas-por-estudiante)
 
 * [Problemas encontrados](https://github.com/Aykull/BlaCEkJack/wiki/Problemas-encontrados)
+
+* [Bitácora](https://github.com/Aykull/BlaCEkJack/wiki/Bit%C3%A1cora)
  
 * [Conclusiones y Recomendaciones del proyecto](https://github.com/Aykull/BlaCEkJack/wiki/Conclusiones-y-Recomendaciones-del-proyecto)
 
