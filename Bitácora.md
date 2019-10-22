@@ -1,0 +1,6 @@
+Bitácora en digital, donde se describen las actividades realizadas, desde reuniones con el
+compañero de trabajo, investigaciones, consultas, etc. Está se puede encontrar hecha a mano,
+se debe describir todo por más insignificante que sea, esto demostrará si ustedes están
+trabajando en realidad. Este es su diario de trabajo, llevan seguimiento de todo en el tiempo,
+imaginen que si un compañero los releva en su trabajo, le bastaría con leer sus bitácoras para
+seguir el trabajo.
