@@ -1,0 +1,1 @@
+pos se describe todo con entradas y salidas
