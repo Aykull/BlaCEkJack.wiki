@@ -23,10 +23,47 @@ Esta función, trabaja similar a la anterior sin embargo solo elimina una carta 
 
 Sus entradas son el deck, un numero aleatorio y un contador aleatorio. Con esto su salida es asignar una carta aleatoria al jugador.
 
+### (lenList lista)
+
+Recibe una lista y su salida es la longitud de la misma.
+
+### (recorrerDeck deck)
+
+Función para iniciar el recorrido de una lista, su salida es una función auxiliar.
+
+### (auxRecorrerDeck jugador randomC deck) 
+
+Sus entradas son el jugador, una carta aleatoria del deck y el deck, en esta función se despliega un input para realizar pruebas, y en caso de cumplirse se pide una carta con la función (PedirCarta Jugador numRandom deck)
+
+### (soliCarta j)
+
+Es el input utilizado en (auxRecorrerDeck jugador randomC deck) para realizar las pruebas, su salida indica cual jugador esta solicitando carta y da la respuesta. 
 
 ### (PedirCarta Jugador numRandom deck)
 
 Para esta función se debe poner a que jugador, se calcula un número aleatorio y se pasa el deck. Con esto se busca asignar una carta al jugador que este en turno, y esta sería la salida de la función.
+
+### (aux1PedirCarta Jugador numRandom deck)
+
+Sus entradas cuentan al jugador, un numero aleatorio y el deck. Sus conciciones son sobre cual jugador es, estando en uno se llaman dos funciones, (aux2PedirCarta Jugador numRandom deck) y (verificar21 listaJugador J).
+
+### (aux2PedirCarta Jugador numRandom deck)
+
+Se tiene en cuenta a cuál jugador se le agregará una carta aleatoria, así mismo se usa (verificar21 listaJugador J) y (cartasAleatorias deck numRandom contRandom) para saber si se puede agregar una carta y en caso de que sea posible, agregar una carta aleatoria a la lista de carta del jugador.
+
+### (comparacion carta)
+
+Se tiene una entrada de una carta y su salida es (auxComparacion carta cont deck), donde su contador inicia en cero.
+
+### (auxComparacion carta cont deck)
+
+Se inicia con las entradas, siendo estas la carta, el contador y el deck, en donde la función revisa que la carta solicitada este en el deck generado en la interfaz.
+
+### (define (deckGUI carta deck)
+
+Esta función recibe la carta que se desea graficar y el deck. En caso de que la carta sea cero, se da la primera carta del deck, en caso contrario se hace recursión en donde el número de la carta disminuye en una unidad y al deck se le quita la primera carta.
+
+### (verificar21 listaJugador J)
 
 ## Funciones implementadas para la interfaz de la tarea
 
